@@ -1,0 +1,20 @@
+.env
+venv/
+__pycache__/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python generated files
+*.pyc
+.pytest_cache/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+gemini-test.json
+test_gemini.py

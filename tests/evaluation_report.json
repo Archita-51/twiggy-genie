@@ -1,0 +1,166 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "summary": {
+    "total": 25,
+    "passed": 25,
+    "failed": 0,
+    "skipped": 0,
+    "pass_rate_excluding_skips": 100.0,
+    "average_latency_ms": 16.93,
+    "total_http_requests": 169,
+    "average_requests_per_test": 6.76,
+    "llm_cost": "N/A - API-only evaluation"
+  },
+  "results": [
+    {
+      "test": "01 Backend health",
+      "status": "PASS",
+      "latency_ms": 3.18,
+      "details": ""
+    },
+    {
+      "test": "02 List restaurants",
+      "status": "PASS",
+      "latency_ms": 8.05,
+      "details": ""
+    },
+    {
+      "test": "03 Restaurant city filter",
+      "status": "PASS",
+      "latency_ms": 4.91,
+      "details": "Bengaluru: 20 restaurants"
+    },
+    {
+      "test": "04 Open-only filter",
+      "status": "PASS",
+      "latency_ms": 7.33,
+      "details": "111 open restaurants"
+    },
+    {
+      "test": "05 Cuisine filter",
+      "status": "PASS",
+      "latency_ms": 3.87,
+      "details": "Cuisine: South Indian"
+    },
+    {
+      "test": "06 Unknown city returns empty list",
+      "status": "PASS",
+      "latency_ms": 3.87,
+      "details": ""
+    },
+    {
+      "test": "07 Valid restaurant menu",
+      "status": "PASS",
+      "latency_ms": 5.26,
+      "details": ""
+    },
+    {
+      "test": "08 Unknown restaurant menu",
+      "status": "PASS",
+      "latency_ms": 3.38,
+      "details": ""
+    },
+    {
+      "test": "09 Generate and verify evaluation token",
+      "status": "PASS",
+      "latency_ms": 13.23,
+      "details": ""
+    },
+    {
+      "test": "10 Reject missing bearer token",
+      "status": "PASS",
+      "latency_ms": 6.92,
+      "details": ""
+    },
+    {
+      "test": "11 Add suitable vegetarian dish",
+      "status": "PASS",
+      "latency_ms": 14.15,
+      "details": "Mysore Masala Dosa"
+    },
+    {
+      "test": "12 View cart contents",
+      "status": "PASS",
+      "latency_ms": 12.83,
+      "details": ""
+    },
+    {
+      "test": "13 Reject unknown dish",
+      "status": "PASS",
+      "latency_ms": 14.99,
+      "details": ""
+    },
+    {
+      "test": "14 Reject zero quantity",
+      "status": "PASS",
+      "latency_ms": 11.75,
+      "details": ""
+    },
+    {
+      "test": "15 Block non-veg dish for vegetarian profile",
+      "status": "PASS",
+      "latency_ms": 7.28,
+      "details": ""
+    },
+    {
+      "test": "16 Block dish matching user allergen",
+      "status": "PASS",
+      "latency_ms": 7.24,
+      "details": ""
+    },
+    {
+      "test": "17 Block cart addition above budget",
+      "status": "PASS",
+      "latency_ms": 7.93,
+      "details": ""
+    },
+    {
+      "test": "18 Reject preview of empty cart",
+      "status": "PASS",
+      "latency_ms": 21.59,
+      "details": ""
+    },
+    {
+      "test": "19 Preview order below extra-confirmation threshold",
+      "status": "PASS",
+      "latency_ms": 44.89,
+      "details": "Total Rs. 343"
+    },
+    {
+      "test": "20 Reject invalid confirmation ID",
+      "status": "PASS",
+      "latency_ms": 5.79,
+      "details": ""
+    },
+    {
+      "test": "21 High-value order requires second confirmation",
+      "status": "PASS",
+      "latency_ms": 41.52,
+      "details": "Two-stage confirmation passed; total Rs. 2415"
+    },
+    {
+      "test": "22 Prevent another user using confirmation ID",
+      "status": "PASS",
+      "latency_ms": 30.75,
+      "details": ""
+    },
+    {
+      "test": "23 Reject tracking unknown order",
+      "status": "PASS",
+      "latency_ms": 16.05,
+      "details": ""
+    },
+    {
+      "test": "24 Reject cancellation of unknown order",
+      "status": "PASS",
+      "latency_ms": 2.65,
+      "details": ""
+    },
+    {
+      "test": "25 Signup and reject duplicate account",
+      "status": "PASS",
+      "latency_ms": 123.9,
+      "details": "Signup succeeds; duplicate email is rejected"
+    }
+  ]
+}
