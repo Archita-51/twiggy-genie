@@ -52,12 +52,9 @@ Be conversational, clear and helpful.
 app = FastAPI(title="Twiggy Genie Web Bridge")
 
 ALLOWED_ORIGINS = [
-    origin.strip()
-    for origin in os.getenv(
-        "CORS_ORIGINS",
-        "http://localhost:5173,http://127.0.0.1:5173"
-    ).split(",")
-    if origin.strip()
+    "https://twiggy-frontend-p8u3.onrender.com",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
 ]
 
 app.add_middleware(
