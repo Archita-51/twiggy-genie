@@ -4,7 +4,7 @@ import hmac
 import uuid
 
 from datetime import datetime, timedelta, timezone
-
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI, HTTPException, Header
 from pydantic import BaseModel, Field
 
@@ -12,6 +12,13 @@ from backend.data_loader import restaurants, dishes
 
 
 app = FastAPI(title="Twiggy Genie API")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 # ---------------- TEMPORARY STORAGE ----------------
